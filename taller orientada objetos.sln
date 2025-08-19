@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "taller orientada objetos", "taller orientada objetos\taller orientada objetos.csproj", "{8A00EEA5-8819-4861-8CB9-F5365AD646ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A00EEA5-8819-4861-8CB9-F5365AD646ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A00EEA5-8819-4861-8CB9-F5365AD646ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A00EEA5-8819-4861-8CB9-F5365AD646ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A00EEA5-8819-4861-8CB9-F5365AD646ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E1AB03EB-85C4-467D-AC00-0F854EE58B94}
+	EndGlobalSection
+EndGlobal
